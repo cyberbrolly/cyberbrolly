@@ -30,13 +30,13 @@
 
 Name    : Brolly the dev
 Handle  : cyberbrolly
-Role    : Full-Stack Developer · Open Source
+Role    : Software Engineer · Open Source Contributor
 Location:  🇳🇬
 Focus   : Backend Systems · Dev Tooling · Real-Time Data
 Status  : [████████░░] Building in public
 ```
 
-Fullstack dev · Open source · 🇳🇬 · CS '26 · Marketing & Social Lead @ **[EventInbox](https://github.com/eventinbox)** — an open-source webhook delivery infrastructure pushing real-time events to developers everywhere.
+Software Engineer · Open Source Contributor · 🇳🇬 · CS '26 · Marketing & Social Lead @ **[EventInbox](https://github.com/eventinbox)** — an open-source webhook delivery infrastructure pushing real-time events to developers everywhere.
 
 ---
 
