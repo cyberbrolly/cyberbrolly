@@ -30,17 +30,7 @@
 
 Name    : Brolly the dev
 Handle  : cyberbrolly
-Role    : Software Engineer · Open Source Contributor
-Location:  🇳🇬
-Focus   : Backend Systems · Dev Tooling · Real-Time Data
-Status  : [████████░░] Building in public
-```
-
-Software Engineer · Open Source Contributor · 🇳🇬 · CS '26 · Marketing & Social Lead @ **[EventInbox](https://github.com/eventinbox)** — an open-source webhook delivery infrastructure pushing real-time events to developers everywhere.
-
----
-
-## `> ls ./projects`
+Role    : Software Engineer · Open Source Contributor## `> ls ./projects`
 
 <table>
 <tr>
@@ -73,6 +63,16 @@ Open-source webhook delivery infrastructure. Reliable, scalable, dev-first.
 </table>
 
 ---
+
+Location:  🇳🇬
+Focus   : Backend Systems · Dev Tooling · Real-Time Data
+Status  : [████████░░] Building in public
+```
+
+Software Engineer · Open Source Contributor · 🇳🇬 · CS '26 · Marketing & Social Lead @ **[EventInbox](https://github.com/eventinbox)** — an open-source webhook delivery infrastructure pushing real-time events to developers everywhere.
+
+---
+
 
 ## `> cat skills.json`
 
