@@ -32,37 +32,7 @@ Name    : Brolly the dev
 Handle  : cyberbrolly
 Role    : Software Engineer · Open Source Contributor## `> ls ./projects`
 
-<table>
-<tr>
-<td width="50%">
 
-### ⚡ [NeuralDash](https://github.com/cyberbrolly/neural-dash)
-Real-time social media monitoring dashboard for developers. Tracks activity across **9 developer platforms** — all in one place.
-
-`Python` `Flask` `WebSockets` `CSS`
-
-</td>
-<td width="50%">
-
-
-### 💬 [Threadline](https://github.com/cyberbrolly/threadline)
-A clean, threaded conversation UI — think structured discussions, done right.
-
-`React` `TypeScript` `CSS`
-
-</td>
-<td width="50%">
-
-### 📬 [EventInbox](https://github.com/eventinbox)
-Open-source webhook delivery infrastructure. Reliable, scalable, dev-first.
-
-`Go/Node` `Webhooks` `Open Source`
-
-</td>
-</tr>
-</table>
-
----
 
 Location:  🇳🇬
 Focus   : Backend Systems · Dev Tooling · Real-Time Data
